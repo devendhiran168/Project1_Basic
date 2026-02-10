@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Codepen Header</title>
+
+	<style>
+		body{
+			margin: 0;
+			background-color: lightblue;
+			font-family: Arial, sans-serif;
+		}
+
+		header{
+			background-color: black;
+			padding: 10px 20px;
+		}
+
+		nav{
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+		}
+
+		/* Left section */
+		.left{
+			display: flex;
+			align-items: center;
+			gap: 10px;
+		}
+
+		.left h2{
+			color: white;
+			margin: 0;
+			display: flex;
+			align-items: center;
+			gap: 5px;
+		}
+
+		/* Right section */
+		.right{
+			display: flex;
+			align-items: center;
+			gap: 8px;
+		}
+
+		header nav a{
+			text-decoration: none;
+			font-size: 16px;
+			color: white;
+			font-weight: bold;
+			background-color: silver;
+			padding: 8px 12px;
+			border-radius: 3px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+
+		header nav a img{
+			height: 22px;
+			width: 22px;
+		}
+
+		.head{
+			text-align: center;
+		}
+
+		.h4{
+			text-align: center;
+		}
+
+		.b1 h2{
+			text-align: center;
+		}
+
+		.butlst1{
+			text-align: center;
+			display: flex;
+			column-gap: 12px;
+			justify-content: center;
+		}
+
+		.butlst1 button{
+			padding: 10px 20px;
+			color: white;
+		}
+
+		.b11{
+			background-color: #2E81FF;
+			border:  #2E81FF;
+			border-radius: 5px;
+		}
+
+		.b11:hover{
+			background-color: #004DBD;
+		}
+
+		.b22{
+			background-color: #8A8A8A;
+			border-radius: 5px;
+			border: #8A8A8A;
+		}
+
+		.b22:hover{
+			background-color: #696969;
+		}
+
+		.b33{
+			background-color: #00F000;
+			border: #00F000;
+			border-radius: 5px;
+		}
+
+		.b33:hover{
+			background-color: #14BF00;
+		}
+
+		.b44{
+			background-color: red;
+			border: red;
+			border-radius: 5px;
+		}
+		.b44:hover{
+			background-color: #AB0000;
+		}
+
+		.bg h2{
+			text-align: center;
+		}
+
+		.b2{
+			display: flex;
+			justify-content: center;
+			column-gap: 15px;
+		}
+
+		.b2 button{
+			padding: 8px 20px;
+			color: white;
+			background-color: #14E300;
+			border: #14E300;
+			border-radius: 5px;
+		}
+		
+		.b21:hover{
+			background-color: #14BF00;
+			transform: scale(1.1);
+		}
+
+		.b12:hover{
+			background-color: #14BF00;
+			transform: scale(1.1);
+		}
+
+		.b23:hover{
+			background-color: #14BF00;
+			transform: scale(1.1);
+		}
+
+		.mb{
+			text-align: center;
+		}
+		.b3{
+			display: flex;
+			justify-content: center;
+			column-gap: 25px;
+		}
+
+		.b3 button{
+			padding: 8px 20px;
+		}
+
+		.b31{
+			background-color: transparent;
+			border-color: #0095F2;
+			border-radius: 5px;
+			color: #0095F2;
+		}
+
+		.b31:hover{
+			background-color: #2E81FF;
+			color: white;
+		}
+
+		.b32{
+			background: linear-gradient(to left bottom, #FFB000, #F27100, #F27100);
+			border: linear-gradient(to, #FFB000, #F27100, #F27100);
+			border-radius: 5px;
+			color: white;
+		}
+
+		.b32:hover{
+			transform: scale(1.1);
+		}
+
+		.b13{
+			background-color: transparent;
+			border-radius: 10px;
+			border-color: #F5F5F5;
+		}
+
+		.b13:hover{
+			color: #0095F2;
+			background-color: #F5F5F5;
+		}
+
+		.b35{
+			border-radius: 20px;
+			background-color: #8C00B8;
+			color: white;
+			border: #8C00B8;
+			width: 110px;
+		}
+
+		.b35:hover{
+			background-color: #660087;
+		}
+
+		.b34{
+			background-color: whitesmoke;
+			border:whitesmoke;
+			border-radius: 5px;
+
+		}
+
+		.b34:hover{
+			transform: scale(1.1);
+			box-shadow: 0 0 10px rgba(0,0,0,0.3);
+		}
+	</style>
+</head>
+
+<body>
+	<header>
+		<nav>
+			<!-- Left side -->
+			<div class="left">
+				<img src="https://media.licdn.com/dms/image/v2/C560BAQGKtd1slGeUMA/company-logo_200_200/company-logo_200_200/0/1630571543819/codepen_logo?e=2147483647&v=beta&t=0_wc-rXCGN9XLQt3V5jn-DmWQt6PYI-W-TLtoO4gWZM" height="45" width="45">
+				
+				<h2>
+					Untitled
+					<img src="rocket.png" height="22" width="22">
+				</h2>
+			</div>
+
+			<!-- Right side -->
+			<div class="right">
+				<a href="#">Save</a>
+				<a href="#">Setting</a>
+				<a href="#"><img src="layout.png"></a>
+				<a href="#">Sign up</a>
+				<a href="#">Login</a>
+			</div>
+		</nav>
+	</header>
+
+	<div class="head">
+		<h1>CSS-Button</h1>
+	</div>
+
+	<div class="h4">
+		<h4>Hover over the button to see the CSS effect</h4>
+	</div>
+
+	<br>
+	<div class="b1">
+		<h2>Basic Button Styles</h2>
+		<div class="butlst1"> 
+			<button class="b11">Primary</button>
+			<button class="b22">Secondary</button>
+			<button class="b33">Success</button>
+			<button class="b44">Danger</button>
+		</div>
+	</div>
+
+	<br>
+	<br>
+	<div class="bg">
+		<h2>Button Group</h2>
+		<div class="b2">
+			<button class="b21">Left</button>
+			<button class="b12">Middle</button>
+			<button class="b23">Right</button>
+		</div>
+	</div>
+	<br>
+	<br>
+	<div class="mb">
+		<h2>Modern Button Styles</h2>
+		<div class="b3">
+			<button class="b31">Outline</button>
+			<button class="b32">Gradient</button>
+			<button class="b13">Glass</button>
+			<button class="b34">Shadow</button>
+			<button class="b35">Rounded</button>
+		</div>
+	</div>
+
+
+</body>
+</html>
